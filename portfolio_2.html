@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포트폴리오 - 파이썬 개발 & 데이터 분석</title>
+    <style>
+        body {
+            font-family: 'Malgun Gothic', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: #2c3e50;
+            color: #ffffff;
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 4px solid #3498db;
+        }
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin: 5px 0;
+            color: #ecf0f1;
+        }
+        section {
+            background: #ffffff;
+            padding: 30px;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .item {
+            margin-bottom: 25px;
+        }
+        .item:last-child {
+            margin-bottom: 0;
+        }
+        .item h3 {
+            margin: 0 0 10px 0;
+            color: #3498db;
+        }
+        .item-meta {
+            font-weight: bold;
+            color: #7f8c8d;
+            margin-bottom: 10px;
+        }
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .tags {
+            margin-top: 15px;
+        }
+        .tag {
+            display: inline-block;
+            background: #ecf0f1;
+            color: #2c3e50;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>나윤태</h1>
+            <p>데이터 분석가 / Python 개발자</p>
+            <p>📧 email@example.com | 💻 github.com/username</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="profile">
+            <h2>Profile</h2>
+            <p>공간 데이터 처리 실무 경험과 Python 기반의 데이터 분석 및 웹 애플리케이션 개발 역량을 보유하고 있습니다. 로우 데이터에서 인사이트를 도출하는 과정부터, 구현된 로직을 클라우드 서버에 배포하여 실제 서비스로 운영하는 전체 사이클을 경험했습니다.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Data Analysis</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">AWS EC2</span>
+                <span class="tag">QGIS</span>
+                <span class="tag">AutoCAD</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            
+            <div class="item">
+                <h3>점메추(메뉴 추천) 챗봇 서비스</h3>
+                <div class="item-meta">사용 기술: Python, Streamlit, AWS EC2, 외부 API</div>
+                <ul>
+                    <li>메뉴 추천 챗봇 시스템 아키텍처 설계 및 데이터베이스 관리.</li>
+                    <li>API 연동을 통한 데이터 송수신 처리 및 Streamlit 기반 웹 인터페이스 구현.</li>
+                    <li>AWS EC2 인스턴스 환경 세팅, nohup을 활용한 무중단 배포 및 도메인 연결 설정.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <h3>MLB 투구 데이터 시각화 및 상관관계 분석</h3>
+                <div class="item-meta">사용 기술: Python</div>
+                <ul>
+                    <li>MLB 투구 데이터를 파싱하여 구종, 구속, 무브먼트 데이터 전처리 수행.</li>
+                    <li>데이터 시각화를 통해 투구의 무브먼트 및 구속이 헛스윙률에 미치는 영향 분석 및 인사이트 도출.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <h3>TFT 최적 조합 탐색 알고리즘</h3>
+                <div class="item-meta">사용 기술: Python</div>
+                <ul>
+                    <li>게임 내 챔피언 속성 및 시너지 데이터 구조화.</li>
+                    <li>비고유 시너지를 가장 많이 활성화할 수 있는 최적의 팀 구성 탐색 로직 및 알고리즘 개발.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Work Experience</h2>
+            <div class="item">
+                <h3>UST21</h3>
+                <div class="item-meta">공간 정보 데이터 처리 및 무인선 운용</div>
+                <ul>
+                    <li>QGIS 및 AutoCAD를 활용한 해양 공간 정보 데이터 가공.</li>
+                    <li>소형 무인선(Blueboat) 운용 및 Mission Planner, Q Ground Control 소프트웨어 제어.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>IT 국비교육 수료</strong> (Python 기반 데이터 분석 및 프로젝트)</li>
+                <li><strong>ㅇㅇ대학교</strong> 공간정보공학과 학사 졸업</li>
+            </ul>
+        </section>
+    </div>
+
+</body>
+</html>
